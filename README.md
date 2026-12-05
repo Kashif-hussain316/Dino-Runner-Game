@@ -29,6 +29,11 @@ A 2D endless-runner game developed using **C++ and SFML**. Control a dinosaur, a
 ### Gameplay Screenshot 2
 ![Dino Runner Gameplay 2](Capture_2.PNG)
 
+## 📄 Project Documentation
+
+- [Project Synopsis](docs/ESD-1-SYNOPSIS.pdf)
+- [Project Presentation](docs/ESDGamePresentation.pptx)
+
 ## 📁 Project Structure
 
 ```text
