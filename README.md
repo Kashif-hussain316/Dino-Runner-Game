@@ -21,6 +21,14 @@ A 2D endless-runner game developed using **C++ and SFML**. Control a dinosaur, a
 - Makefile
 - Visual Studio Code
 
+- ## 📸 Game Screenshots
+
+### Gameplay
+![Dino Runner Gameplay](Capture.PNG)
+
+### Gameplay Screenshot 2
+![Dino Runner Gameplay 2](Capture_2.PNG)
+
 ## 📁 Project Structure
 
 ```text
